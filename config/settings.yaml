@@ -1,0 +1,74 @@
+# GeçenHaftaAi - Ana Sistem Ayarları
+
+# Sistem Genel Ayarları
+system:
+  name: "GeçenHaftaAi"
+  version: "1.0.0"
+  language: "tr"
+  timezone: "Europe/Istanbul"
+  max_workers: 4
+  request_delay: [5, 10]  # min, max seconds - rate limiting için artırıldı
+  timeout: 30
+
+# LLM Ayarları
+llm:
+  provider: "groq"
+  model: "llama3-70b-8192" # META'nın 70 milyar parametreli mdoeli 
+  max_tokens: 4096
+  temperature: 0.7 #yaratıcılık derecesi
+  top_p: 0.9 #en olası %90 lık dilimden seçim
+  retry_attempts: 3
+  rate_limit: 20 
+
+# Veri Toplama Ayarları
+data_collection:
+  max_articles_per_source: 50  # Daha da artırıldı
+  min_content_length: 20   # Çok esnek
+  min_title_length: 3      # Çok esnek
+  max_age_days: 7
+  enable_youtube: true
+  enable_rss: true
+  enable_web_scraping: true
+  enable_google_search: false  # Eski Google'ı kapat
+  enable_google_search_tool: true
+  # HTTP ayarları
+  max_retries: 5           # Artırıldı
+  retry_delay: 3           # Artırıldı
+  request_delay: [2, 5]    # Daha uzun bekleme
+  cache_duration: 600      # 10 dakika cache
+  google_search:
+    max_results_per_query: 5  # Azaltıldı
+    rate_limit_delay: 10  # Artırıldı
+    max_queries_per_domain: 3  # Azaltıldı
+
+# Doğrulama Ayarları
+validation:
+  min_reliability_score: 0.1  # Çok esnek
+  max_similarity_threshold: 0.95  # Çok esnek
+  require_multiple_sources: false  # Tek kaynak da yeterli
+  min_source_count: 1  # Tek kaynak yeterli
+  enable_content_filtering: false  # Filtrelemeyi kapat
+
+# Çıktı Ayarları
+output:
+  formats: ["json", "markdown", "html"]
+  save_raw_data: true
+  save_processed_data: true
+  create_summary: true
+  encoding: "utf-8"
+
+# Logging Ayarları
+logging:
+  level: "DEBUG"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_handler: true
+  console_handler: true
+  log_file: "logs/gecenhaftaai.log"
+  max_file_size: "10MB"
+  backup_count: 5
+
+# Zaman Yönetimi
+time_management:
+  check_interval_hours: 6
+  cleanup_old_data_days: 30
+  backup_interval_hours: 24 

@@ -1,0 +1,1323 @@
+# Veri Kaynakları Konfigürasyonu
+
+# Edebiyat Kaynakları
+literature:
+  news_sites:
+    - name: "BBC Culture"
+      url: "https://www.bbc.com/culture"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "BBC Books"
+      url: "https://www.bbc.com/culture/books"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "The Guardian Books"
+      url: "https://www.theguardian.com/books"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "New York Times Books"
+      url: "https://www.nytimes.com/section/books"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Milliyet Kitap"
+      url: "https://www.milliyet.com.tr/kitap/"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    - name: "Hürriyet Kitap"
+      url: "https://www.hurriyet.com.tr/kitap-sanat/"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    - name: "Sabah Kitap"
+      url: "https://www.sabah.com.tr/kitap"
+      type: "news"
+      language: "tr"
+      reliability: 0.75
+    - name: "Cumhuriyet Kitap"
+      url: "https://www.cumhuriyet.com.tr/kitap"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    # Türk Yayınevleri ve Kitap Platformları
+    - name: "Yapı Kredi Yayınları"
+      url: "https://www.yapikrediyayinlari.com.tr/"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+    - name: "Can Yayınları"
+      url: "https://www.canyayinlari.com/"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+    - name: "İletişim Yayınları"
+      url: "https://iletisim.com.tr/"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+    - name: "Everest Yayınları"
+      url: "https://www.everestyayinlari.com/"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+    - name: "D&R Kitap"
+      url: "https://www.dr.com.tr/kitap"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    - name: "İdefix"
+      url: "https://www.idefix.com/kitap"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    - name: "Kitapyurdu"
+      url: "https://www.kitapyurdu.com/"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    # Türk Edebiyat Dergileri ve Platformları
+    - name: "K24 Edebiyat"
+      url: "https://t24.com.tr/k24"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+    - name: "Edebiyat Haber"
+      url: "https://edebiyathaber.net/"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    - name: "Varlık Dergisi"
+      url: "https://varlik.com.tr/"
+      type: "news"
+      language: "tr"
+      reliability: 0.9
+    - name: "Notos Edebiyat"
+      url: "https://notoskitap.com/"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+    - name: "Arka Kapak Dergisi"
+      url: "https://www.arkakapak.com/"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+    - name: "Kitap Sanat"
+      url: "https://www.kitapsanat.com/"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    - name: "Tüyap Kitap Fuarları"
+      url: "https://www.tuyap.com.tr/fuarlar/kitap-fuarlari"
+      type: "news"
+      language: "tr"
+      reliability: 0.9
+    - name: "Edebiyat Burada"
+      url: "https://www.edebiyatburada.net/"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    - name: "Gazete Duvar Kitap"
+      url: "https://www.gazeteduvar.com.tr/kitap"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+      language: "tr"
+      reliability: 0.85
+    - name: "The Paris Review"
+      url: "https://theparisreview.org/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "London Review of Books"
+      url: "https://www.lrb.co.uk/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Publishers Weekly"
+      url: "https://www.publishersweekly.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.95
+    - name: "Literary Hub"
+      url: "https://lithub.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    # - name: "The Bookseller"  # Rate limiting sorunu - geçici olarak devre dışı
+    #   url: "https://www.thebookseller.com/"
+    #   type: "news"
+    #   language: "en"
+    #   reliability: 0.85
+    - name: "Book Riot"
+      url: "https://bookriot.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "The New Yorker Books"
+      url: "https://www.newyorker.com/books"
+      type: "news"
+      language: "en"
+      reliability: 0.95
+    - name: "The Atlantic Books"
+      url: "https://www.theatlantic.com/books/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    # Uluslararası Yayınevleri
+    - name: "Penguin Random House"
+      url: "https://www.penguinrandomhouse.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "HarperCollins"
+      url: "https://www.harpercollins.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Hachette Book Group"
+      url: "https://www.hachettebookgroup.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Simon & Schuster"
+      url: "https://www.simonandschuster.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Amazon Books"
+      url: "https://www.amazon.com/books-used-books-textbooks/b?ie=UTF8&node=283155"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "Barnes & Noble"
+      url: "https://www.barnesandnoble.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    # Ek İngilizce Edebiyat Kaynakları
+    - name: "Goodreads"
+      url: "https://www.goodreads.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "Literary Review"
+      url: "https://literaryreview.co.uk/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Poetry Foundation"
+      url: "https://www.poetryfoundation.org/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "The Bookseller"
+      url: "https://www.thebookseller.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "PEN America"
+      url: "https://pen.org/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    # Büyük Yayınevleri Newsroom'ları
+    - name: "Penguin Random House News"
+      url: "https://www.penguinrandomhouse.com/news/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "HarperCollins News"
+      url: "https://www.harpercollins.com/news/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Simon & Schuster News"
+      url: "https://www.simonandschuster.com/news/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    # Uluslararası Edebiyat Ödülleri
+    - name: "Nobel Prize Literature"
+      url: "https://www.nobelprize.org/prizes/literature/"
+      type: "news"
+      language: "en"
+      reliability: 0.95
+    - name: "Booker Prize"
+      url: "https://thebookerprizes.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.95
+    - name: "Pulitzer Prizes"
+      url: "https://www.pulitzer.org/"
+      type: "news"
+      language: "en"
+      reliability: 0.95
+    - name: "National Book Awards"
+      url: "https://www.nationalbook.org/"
+      type: "news"
+      language: "en"
+      reliability: 0.95
+
+  rss_feeds:
+    - name: "Goodreads Blog"
+      url: "https://www.goodreads.com/blog.rss"
+      type: "rss"
+      language: "en"
+      reliability: 0.8
+    - name: "Literary Hub"
+      url: "https://lithub.com/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "The Paris Review Blog"
+      url: "https://theparisreview.org/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "London Review of Books"
+      url: "https://www.lrb.co.uk/feed"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "Book Riot"
+      url: "https://bookriot.com/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.8
+    - name: "Kirkus Reviews"
+      url: "https://www.kirkusreviews.com/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "The New York Times Book Review"
+      url: "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "The Guardian Books"
+      url: "https://www.theguardian.com/books/rss"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    # Ek İngilizce Literature RSS Feed'leri
+    - name: "Literary Review RSS"
+      url: "https://literaryreview.co.uk/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "Poetry Foundation RSS"
+      url: "https://www.poetryfoundation.org/rss/"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "The Bookseller RSS"
+      url: "https://www.thebookseller.com/rss"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "PEN America RSS"
+      url: "https://pen.org/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "Penguin Random House RSS"
+      url: "https://www.penguinrandomhouse.com/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "HarperCollins RSS"
+      url: "https://www.harpercollins.com/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    # Türkçe Literature RSS Feed'leri
+    - name: "Arka Kapak RSS"
+      url: "https://www.arkakapak.com/feed/"
+      type: "rss"
+      language: "tr"
+      reliability: 0.85
+    - name: "Kitap Sanat RSS"
+      url: "https://www.kitapsanat.com/feed/"
+      type: "rss"
+      language: "tr"
+      reliability: 0.8
+    - name: "Gazete Duvar Kitap RSS"
+      url: "https://www.gazeteduvar.com.tr/kitap/rss.xml"
+      type: "rss"
+      language: "tr"
+      reliability: 0.85
+    - name: "The Guardian Books"
+      url: "https://www.theguardian.com/books/rss"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "Literary Hub"
+      url: "https://lithub.com/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+
+  youtube_channels:
+    - name: "BookTube"
+      url: "https://www.youtube.com/channel/UCqK_GSMbpiV8spgD3ZGloSw"
+      channel_id: "UCqK_GSMbpiV8spgD3ZGloSw"
+      type: "youtube"
+      language: "en"
+      reliability: 0.7
+    - name: "Literature Review"
+      url: "https://www.youtube.com/channel/UC2UXDak6o7rBm23k3Vv5dww"
+      channel_id: "UC2UXDak6o7rBm23k3Vv5dww"
+      type: "youtube"
+      language: "en"
+      reliability: 0.7
+    - name: "Read by Dev"
+      url: "https://www.youtube.com/channel/UCqK_GSMbpiV8spgD3ZGloSw"
+      channel_id: "UCqK_GSMbpiV8spgD3ZGloSw"
+      type: "youtube"
+      language: "en"
+      reliability: 0.75
+    - name: "WithCindy"
+      url: "https://www.youtube.com/channel/UCjYyqHxEnmx-yJtFzMO9ZQg"
+      channel_id: "UCjYyqHxEnmx-yJtFzMO9ZQg"
+      type: "youtube"
+      language: "en"
+      reliability: 0.75
+    - name: "The New York Times Book Review"
+      url: "https://www.youtube.com/channel/UCqK_GSMbpiV8spgD3ZGloSw"
+      channel_id: "UCqK_GSMbpiV8spgD3ZGloSw"
+      type: "youtube"
+      language: "en"
+      reliability: 0.8
+    # Türkçe Edebiyat YouTube Kanalları
+    - name: "Kitaplık Kedisi"
+      url: "https://www.youtube.com/@kitaplikkedisi"
+      channel_id: "@kitaplikkedisi"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+    - name: "Kafamdaki Okur"
+      url: "https://www.youtube.com/@KafamdakiOkur"
+      channel_id: "@KafamdakiOkur"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+    - name: "Birgün Kitap"
+      url: "https://www.youtube.com/@birgunkitap"
+      channel_id: "@birgunkitap"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+    - name: "Edebiyat Burada"
+      url: "https://www.youtube.com/@edebiyatburada"
+      channel_id: "@edebiyatburada"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+    - name: "Edebiyat Atölyesi"
+      url: "https://www.youtube.com/@edebiyatatolyesi"
+      channel_id: "@edebiyatatolyesi"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+    # İngilizce Edebiyat YouTube Kanalları
+    - name: "BookRiot"
+      url: "https://www.youtube.com/@BookRiot"
+      channel_id: "@BookRiot"
+      type: "youtube"
+      language: "en"
+      reliability: 0.8
+    - name: "Books and Lala"
+      url: "https://www.youtube.com/@booksandlala"
+      channel_id: "@booksandlala"
+      type: "youtube"
+      language: "en"
+      reliability: 0.8
+    - name: "The Bookish Report"
+      url: "https://www.youtube.com/@thebookishreport"
+      channel_id: "@thebookishreport"
+      type: "youtube"
+      language: "en"
+      reliability: 0.8
+
+# Yapay Zeka Kaynakları
+ai:
+  news_sites:
+    # İngilizce AI Haber Siteleri
+    - name: "TechCrunch AI"
+      url: "https://techcrunch.com/tag/artificial-intelligence/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "MIT Technology Review"
+      url: "https://www.technologyreview.com/topic/artificial-intelligence/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "AI News"
+      url: "https://artificialintelligence-news.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "Analytics Vidhya"
+      url: "https://www.analyticsvidhya.com/blog/category/ai-news/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "OpenAI Blog"
+      url: "https://openai.com/blog/"
+      type: "news"
+      language: "en"
+      reliability: 0.95
+    - name: "Google AI Blog"
+      url: "https://blog.google/technology/ai/"
+      type: "news"
+      language: "en"
+      reliability: 0.95
+    - name: "KDnuggets"
+      url: "https://www.kdnuggets.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "Inside Bigdata"
+      url: "https://insidebigdata.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "Datafloq"
+      url: "https://datafloq.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "The BAIR Blog"
+      url: "https://bair.berkeley.edu/blog/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Machine Learning Mastery"
+      url: "https://machinelearningmastery.com/blog/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "Emerj AI Research"
+      url: "https://emerj.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "AI Ethics Lab"
+      url: "https://aiethicslab.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Oxford AI Ethics"
+      url: "https://www.oxford-aiethics.ox.ac.uk/"
+      type: "news"
+      language: "en"
+      reliability: 0.95
+    - name: "UNESCO AI Ethics"
+      url: "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
+      type: "news"
+      language: "en"
+      reliability: 0.95
+    - name: "IBM AI Ethics"
+      url: "https://www.ibm.com/artificial-intelligence/ai-ethics"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "ZDNet AI"
+      url: "https://www.zdnet.com/topic/artificial-intelligence/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "The Next Web AI"
+      url: "https://thenextweb.com/topic/artificial-intelligence/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "Ars Technica AI"
+      url: "https://arstechnica.com/tag/artificial-intelligence/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "The Verge AI"
+      url: "https://www.theverge.com/ai-artificial-intelligence"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    # Türkçe AI Haber Siteleri
+    - name: "AITR"
+      url: "https://ai.org.tr/"
+      type: "news"
+      language: "tr"
+      reliability: 0.9
+    - name: "Habertürk Yapay Zeka"
+      url: "https://www.haberturk.com/ekonomi/teknoloji/yapay-zeka"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+    - name: "TRT Haber Yapay Zeka"
+      url: "https://www.trthaber.com/etiket/yapay-zeka/"
+      type: "news"
+      language: "tr"
+      reliability: 0.9
+    - name: "Onedio Yapay Zeka"
+      url: "https://onedio.com/yapay-zeka-haberleri"
+      type: "news"
+      language: "tr"
+      reliability: 0.75
+    - name: "Webtekno Yapay Zeka"
+      url: "https://www.webtekno.com/yapay-zeka"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    - name: "Webrazzi AI"
+      url: "https://webrazzi.com/tag/yapay-zeka"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+
+  rss_feeds:
+    # İngilizce AI RSS Feed'leri
+    - name: "AI News"
+      url: "https://artificialintelligence-news.com/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.8
+    - name: "TechCrunch AI RSS"
+      url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "MIT Technology Review AI RSS"
+      url: "https://www.technologyreview.com/topic/artificial-intelligence/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "OpenAI Blog RSS"
+      url: "https://openai.com/blog/rss.xml"
+      type: "rss"
+      language: "en"
+      reliability: 0.95
+    - name: "Google AI Blog RSS"
+      url: "https://blog.google/technology/ai/rss/"
+      type: "rss"
+      language: "en"
+      reliability: 0.95
+    - name: "KDnuggets RSS"
+      url: "https://www.kdnuggets.com/feed"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "The BAIR Blog RSS"
+      url: "https://bair.berkeley.edu/blog/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "Machine Learning Mastery RSS"
+      url: "https://machinelearningmastery.com/blog/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "ZDNet AI RSS"
+      url: "https://www.zdnet.com/topic/artificial-intelligence/rss.xml"
+      type: "rss"
+      language: "en"
+      reliability: 0.8
+    # Türkçe AI RSS Feed'leri
+    - name: "TRT Haber Yapay Zeka RSS"
+      url: "https://www.trthaber.com/etiket/yapay-zeka/rss.xml"
+      type: "rss"
+      language: "tr"
+      reliability: 0.9
+    - name: "Webtekno Yapay Zeka RSS"
+      url: "https://www.webtekno.com/yapay-zeka/rss.xml"
+      type: "rss"
+      language: "tr"
+      reliability: 0.8
+
+  youtube_channels:
+    # İngilizce AI YouTube Kanalları
+    - name: "Two Minute Papers"
+      url: "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg"
+      channel_id: "UCbfYPyITQ-7l4upoX8nvctg"
+      type: "youtube"
+      language: "en"
+      reliability: 0.8
+    - name: "Lex Fridman"
+      url: "https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA"
+      channel_id: "UCSHZKyawb77ixDdsGog4iWA"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "Sentdex"
+      url: "https://www.youtube.com/channel/UCfzlCWGWYyIQ0aLC5w48gBQ"
+      channel_id: "UCfzlCWGWYyIQ0aLC5w48gBQ"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "Siraj Raval"
+      url: "https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A"
+      channel_id: "UCWN3xxRkmTPmbKwht9FuE5A"
+      type: "youtube"
+      language: "en"
+      reliability: 0.8
+    - name: "3Blue1Brown"
+      url: "https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw"
+      channel_id: "UCYO_jab_esuFRV4b17AJtAw"
+      type: "youtube"
+      language: "en"
+      reliability: 0.9
+    - name: "Computerphile"
+      url: "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA"
+      channel_id: "UC9-y-6csu5WGm29I7JiwpnA"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "Google Developers"
+      url: "https://www.youtube.com/channel/UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      channel_id: "UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      type: "youtube"
+      language: "en"
+      reliability: 0.9
+    - name: "Microsoft Developer"
+      url: "https://www.youtube.com/channel/UCsMica-v34Irf9KVTh6xx-g"
+      channel_id: "UCsMica-v34Irf9KVTh6xx-g"
+      type: "youtube"
+      language: "en"
+      reliability: 0.9
+    - name: "OpenAI"
+      url: "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A"
+      channel_id: "UCXZCJLdBC09xxGZ6gcdrc6A"
+      type: "youtube"
+      language: "en"
+      reliability: 0.95
+    # Türkçe AI YouTube Kanalları
+    - name: "Barış Özcan"
+      url: "https://www.youtube.com/channel/UCv6jcPwFujuTIwFQ11jt1bQ"
+      channel_id: "UCv6jcPwFujuTIwFQ11jt1bQ"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.85
+    - name: "Erdal Kaplanseren"
+      url: "https://www.youtube.com/channel/UCQKXqKJjqXKjqXKjqXKjqXK"
+      channel_id: "UCQKXqKXqKXqKXqKXqKXqKXqK"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+
+# Teknoloji Kaynakları
+technology:
+  news_sites:
+    # İngilizce Teknoloji Haber Siteleri
+    - name: "The Verge"
+      url: "https://www.theverge.com/tech"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "Wired"
+      url: "https://www.wired.com/category/tech/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "Ars Technica"
+      url: "https://arstechnica.com/tech-policy/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "TechRadar"
+      url: "https://www.techradar.com/news"
+      type: "news"
+      language: "en"
+      reliability: 0.75
+    - name: "The Next Web"
+      url: "https://thenextweb.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "TechCrunch"
+      url: "https://techcrunch.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "ZDNet"
+      url: "https://www.zdnet.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "CNET"
+      url: "https://www.cnet.com/news/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "Engadget"
+      url: "https://www.engadget.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "Gizmodo"
+      url: "https://gizmodo.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.75
+    - name: "VentureBeat"
+      url: "https://venturebeat.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "AnandTech"
+      url: "https://www.anandtech.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    # Türkçe Teknoloji Haber Siteleri
+    - name: "Webrazzi"
+      url: "https://webrazzi.com/"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+    - name: "ShiftDelete.Net"
+      url: "https://shiftdelete.net/"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    - name: "DonanımHaber"
+      url: "https://www.donanimhaber.com/"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    - name: "Technopat"
+      url: "https://www.technopat.net/"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+    - name: "CHIP Online Türkiye"
+      url: "https://www.chip.com.tr/"
+      type: "news"
+      language: "tr"
+      reliability: 0.75
+    - name: "LOG.com.tr"
+      url: "https://www.log.com.tr/"
+      type: "news"
+      language: "tr"
+      reliability: 0.75
+    - name: "Teknoloji Oku"
+      url: "https://teknolojioku.com/"
+      type: "news"
+      language: "tr"
+      reliability: 0.7
+
+  rss_feeds:
+    # İngilizce RSS Feed'leri
+    - name: "Engadget RSS"
+      url: "https://www.engadget.com/rss.xml"
+      type: "rss"
+      language: "en"
+      reliability: 0.8
+    - name: "Gizmodo RSS"
+      url: "https://gizmodo.com/rss"
+      type: "rss"
+      language: "en"
+      reliability: 0.75
+    - name: "TechCrunch RSS"
+      url: "https://techcrunch.com/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "The Verge RSS"
+      url: "https://www.theverge.com/rss/index.xml"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "Wired RSS"
+      url: "https://www.wired.com/feed/rss"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "Ars Technica RSS"
+      url: "https://feeds.arstechnica.com/arstechnica/index"
+      type: "rss"
+      language: "en"
+      reliability: 0.8
+    # Türkçe RSS Feed'leri
+    - name: "Webrazzi RSS"
+      url: "https://webrazzi.com/feed/"
+      type: "rss"
+      language: "tr"
+      reliability: 0.85
+    - name: "ShiftDelete RSS"
+      url: "https://shiftdelete.net/feed/"
+      type: "rss"
+      language: "tr"
+      reliability: 0.8
+    - name: "DonanımHaber RSS"
+      url: "https://www.donanimhaber.com/rss.xml"
+      type: "rss"
+      language: "tr"
+      reliability: 0.8
+
+  youtube_channels:
+    # İngilizce Teknoloji YouTube Kanalları
+    - name: "Marques Brownlee (MKBHD)"
+      url: "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ"
+      channel_id: "UCBJycsmduvYEL83R_U4JriQ"
+      type: "youtube"
+      language: "en"
+      reliability: 0.8
+    - name: "Linus Tech Tips"
+      url: "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw"
+      channel_id: "UCXuqSBlHAE6Xw-yeJA0Tunw"
+      type: "youtube"
+      language: "en"
+      reliability: 0.75
+    - name: "The Verge"
+      url: "https://www.youtube.com/channel/UCddiUEpeqJcYeBxX1IVBKvQ"
+      channel_id: "UCddiUEpeqJcYeBxX1IVBKvQ"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "CNET"
+      url: "https://www.youtube.com/channel/UC9mJ9mKz5hQH2k1zGCWWKiw"
+      channel_id: "UC9mJ9mKz5hQH2k1zGCWWKiw"
+      type: "youtube"
+      language: "en"
+      reliability: 0.8
+    - name: "Engadget"
+      url: "https://www.youtube.com/channel/UCjJelgSIwqNb0TpQaLD8eOw"
+      channel_id: "UCjJelgSIwqNb0TpQaLD8eOw"
+      type: "youtube"
+      language: "en"
+      reliability: 0.8
+    - name: "Ars Technica"
+      url: "https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA"
+      channel_id: "UCHnyfMqiRRG1u-2MsSQLbXA"
+      type: "youtube"
+      language: "en"
+      reliability: 0.8
+    - name: "TechCrunch"
+      url: "https://www.youtube.com/channel/UCVHFUqWoyNs_o7ZoWvnMZMQ"
+      channel_id: "UCVHFUqWoyNs_o7ZoWvnMZMQ"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "Google Developers"
+      url: "https://www.youtube.com/channel/UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      channel_id: "UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      type: "youtube"
+      language: "en"
+      reliability: 0.9
+    - name: "Microsoft Developer"
+      url: "https://www.youtube.com/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ"
+      channel_id: "UC-9-kyTW8ZkZNDHQJ6FgpwQ"
+      type: "youtube"
+      language: "en"
+      reliability: 0.9
+    - name: "Apple (Official)"
+      url: "https://www.youtube.com/channel/UCE_M8A5yxnLfW0KghEeajjw"
+      channel_id: "UCE_M8A5yxnLfW0KghEeajjw"
+      type: "youtube"
+      language: "en"
+      reliability: 0.9
+    # Türkçe Teknoloji YouTube Kanalları
+    - name: "Webrazzi TV"
+      url: "https://www.youtube.com/channel/UCJ5v_MCY6GNUBTO8-D3XoAg"
+      channel_id: "UCJ5v_MCY6GNUBTO8-D3XoAg"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.85
+    - name: "ShiftDelete.Net"
+      url: "https://www.youtube.com/channel/UCJ5v_MCY6GNUBTO8-D3XoAg"
+      channel_id: "UCJ5v_MCY6GNUBTO8-D3XoAg"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+    - name: "DonanımHaber"
+      url: "https://www.youtube.com/channel/UCJ5v_MCY6GNUBTO8-D3XoAg"
+      channel_id: "UCJ5v_MCY6GNUBTO8-D3XoAg"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+    - name: "Hardware Plus"
+      url: "https://www.youtube.com/channel/UCJ5v_MCY6GNUBTO8-D3XoAg"
+      channel_id: "UCJ5v_MCY6GNUBTO8-D3XoAg"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+    - name: "Technopat"
+      url: "https://www.youtube.com/channel/UCJ5v_MCY6GNUBTO8-D3XoAg"
+      channel_id: "UCJ5v_MCY6GNUBTO8-D3XoAg"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+    - name: "Barış Özcan"
+      url: "https://www.youtube.com/channel/UCv6jcPwFujuTIwFQ11jt1Yw"
+      channel_id: "UCv6jcPwFujuTIwFQ11jt1Yw"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.85
+    - name: "Erdal Kaplanseren"
+      url: "https://www.youtube.com/channel/UCJ5v_MCY6GNUBTO8-D3XoAg"
+      channel_id: "UCJ5v_MCY6GNUBTO8-D3XoAg"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+    - name: "Tolga Cem Küçükyılmaz"
+      url: "https://www.youtube.com/channel/UCJ5v_MCY6GNUBTO8-D3XoAg"
+      channel_id: "UCJ5v_MCY6GNUBTO8-D3XoAg"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.8
+
+# Bilim Kaynakları
+science:
+  news_sites:
+    # Büyük Bilimsel Kurumlar
+    - name: "CERN"
+      url: "https://home.cern/news"
+      type: "academic"
+      language: "en"
+      reliability: 0.98
+    - name: "NASA"
+      url: "https://www.nasa.gov/news/"
+      type: "academic"
+      language: "en"
+      reliability: 0.98
+    - name: "ESA"
+      url: "https://www.esa.int/News"
+      type: "academic"
+      language: "en"
+      reliability: 0.98
+    - name: "JAXA"
+      url: "https://global.jaxa.jp/news/"
+      type: "academic"
+      language: "en"
+      reliability: 0.95
+    - name: "Roscosmos"
+      url: "https://www.roscosmos.ru/news/"
+      type: "academic"
+      language: "en"
+      reliability: 0.9
+    - name: "CNSA"
+      url: "http://www.cnsa.gov.cn/english/"
+      type: "academic"
+      language: "en"
+      reliability: 0.9
+    - name: "ISRO"
+      url: "https://www.isro.gov.in/news"
+      type: "academic"
+      language: "en"
+      reliability: 0.9
+    # Prestijli Bilimsel Dergiler
+    - name: "Nature"
+      url: "https://www.nature.com/news"
+      type: "academic"
+      language: "en"
+      reliability: 0.95
+    - name: "Science"
+      url: "https://www.science.org/news"
+      type: "academic"
+      language: "en"
+      reliability: 0.95
+    - name: "Scientific American"
+      url: "https://www.scientificamerican.com/news/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "New Scientist"
+      url: "https://www.newscientist.com/news/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "Science Daily"
+      url: "https://www.sciencedaily.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "Phys.org"
+      url: "https://phys.org/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "EurekAlert!"
+      url: "https://www.eurekalert.org/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Science Alert"
+      url: "https://www.sciencealert.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "Live Science"
+      url: "https://www.livescience.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    - name: "Space.com"
+      url: "https://www.space.com/news"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "Astronomy.com"
+      url: "https://astronomy.com/news"
+      type: "news"
+      language: "en"
+      reliability: 0.85
+    - name: "Physics World"
+      url: "https://physicsworld.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Chemistry World"
+      url: "https://www.chemistryworld.com/"
+      type: "news"
+      language: "en"
+      reliability: 0.9
+    - name: "Biology News"
+      url: "https://www.biologynews.net/"
+      type: "news"
+      language: "en"
+      reliability: 0.8
+    # Türkçe Bilim Kaynakları
+    - name: "Bilim ve Teknik"
+      url: "https://bilimteknik.tubitak.gov.tr/"
+      type: "news"
+      language: "tr"
+      reliability: 0.9
+    - name: "Bilim Genç"
+      url: "https://bilimgenc.tubitak.gov.tr/"
+      type: "news"
+      language: "tr"
+      reliability: 0.9
+    - name: "TÜBİTAK"
+      url: "https://www.tubitak.gov.tr/tr/haberler"
+      type: "news"
+      language: "tr"
+      reliability: 0.95
+    - name: "TRT Bilim"
+      url: "https://www.trthaber.com/etiket/bilim/"
+      type: "news"
+      language: "tr"
+      reliability: 0.85
+    - name: "Hürriyet Bilim"
+      url: "https://www.hurriyet.com.tr/bilim/"
+      type: "news"
+      language: "tr"
+      reliability: 0.8
+
+  rss_feeds:
+    # Büyük Bilimsel Kurumlar RSS
+    - name: "CERN News RSS"
+      url: "https://home.cern/news/feed"
+      type: "rss"
+      language: "en"
+      reliability: 0.98
+    - name: "NASA News RSS"
+      url: "https://www.nasa.gov/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.98
+    - name: "ESA News RSS"
+      url: "https://www.esa.int/rssfeed/ESA"
+      type: "rss"
+      language: "en"
+      reliability: 0.98
+    - name: "JAXA News RSS"
+      url: "https://global.jaxa.jp/news/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.95
+    # Prestijli Bilimsel Dergiler RSS
+    - name: "Nature News RSS"
+      url: "https://www.nature.com/news.rss"
+      type: "rss"
+      language: "en"
+      reliability: 0.95
+    - name: "Science News RSS"
+      url: "https://www.science.org/rss/news_current.xml"
+      type: "rss"
+      language: "en"
+      reliability: 0.95
+    - name: "Scientific American RSS"
+      url: "https://rss.sciam.com/ScientificAmerican-News"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "New Scientist RSS"
+      url: "https://www.newscientist.com/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "Science Daily RSS"
+      url: "https://www.sciencedaily.com/rss/top/technology.xml"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "Phys.org RSS"
+      url: "https://phys.org/rss-feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "EurekAlert! RSS"
+      url: "https://www.eurekalert.org/rss.xml"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "Space.com RSS"
+      url: "https://www.space.com/feeds/all"
+      type: "rss"
+      language: "en"
+      reliability: 0.85
+    - name: "Physics World RSS"
+      url: "https://physicsworld.com/feed/"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    - name: "Chemistry World RSS"
+      url: "https://www.chemistryworld.com/rss"
+      type: "rss"
+      language: "en"
+      reliability: 0.9
+    # Türkçe Bilim RSS Feed'leri
+    - name: "TÜBİTAK RSS"
+      url: "https://www.tubitak.gov.tr/tr/rss/haberler"
+      type: "rss"
+      language: "tr"
+      reliability: 0.95
+    - name: "Bilim ve Teknik RSS"
+      url: "https://bilimteknik.tubitak.gov.tr/rss"
+      type: "rss"
+      language: "tr"
+      reliability: 0.9
+    - name: "Bilim Genç RSS"
+      url: "https://bilimgenc.tubitak.gov.tr/rss"
+      type: "rss"
+      language: "tr"
+      reliability: 0.9
+
+  youtube_channels:
+    # Büyük Bilimsel Kurumlar YouTube
+    - name: "NASA"
+      url: "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ"
+      channel_id: "UCLA_DiR1FfKNvjuUpBHmylQ"
+      type: "youtube"
+      language: "en"
+      reliability: 0.98
+    - name: "ESA"
+      url: "https://www.youtube.com/channel/UCIBaDqAbGlFDeS33shmlD0A"
+      channel_id: "UCIBaDqAbGlFDeS33shmlD0A"
+      type: "youtube"
+      language: "en"
+      reliability: 0.98
+    - name: "CERN"
+      url: "https://www.youtube.com/channel/UCM2wxHkXwrLh9qXjGzqHqJQ"
+      channel_id: "UCM2wxHkXwrLh9qXjGzqHqJQ"
+      type: "youtube"
+      language: "en"
+      reliability: 0.98
+    - name: "JAXA"
+      url: "https://www.youtube.com/channel/UCzQpfCQrC3u8g9XaLuuo3Sw"
+      channel_id: "UCzQpfCQrC3u8g9XaLuuo3Sw"
+      type: "youtube"
+      language: "en"
+      reliability: 0.95
+    # Popüler Bilim YouTube Kanalları
+    - name: "Kurzgesagt"
+      url: "https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q"
+      channel_id: "UCsXVk37bltHxD1rDPwtNM8Q"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "Veritasium"
+      url: "https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA"
+      channel_id: "UCHnyfMqiRRG1u-2MsSQLbXA"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "Vsauce"
+      url: "https://www.youtube.com/channel/UC6nSFpj9HTCZ5t-N3Rm3-HA"
+      channel_id: "UC6nSFpj9HTCZ5t-N3Rm3-HA"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "SciShow"
+      url: "https://www.youtube.com/channel/UCZYTClx2T1of7BRZ86-8fow"
+      channel_id: "UCZYTClx2T1of7BRZ86-8fow"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "MinutePhysics"
+      url: "https://www.youtube.com/channel/UCUHW94eEFW7hkUMVaZz4eDg"
+      channel_id: "UCUHW94eEFW7hkUMVaZz4eDg"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "Numberphile"
+      url: "https://www.youtube.com/channel/UCoxcjq-8xIDTYp3uz647V5A"
+      channel_id: "UCoxcjq-8xIDTYp3uz647V5A"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "PBS Space Time"
+      url: "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g"
+      channel_id: "UC7_gcs09iThXybpVgjHZ_7g"
+      type: "youtube"
+      language: "en"
+      reliability: 0.9
+    - name: "CrashCourse"
+      url: "https://www.youtube.com/channel/UCX6b17PVsYBQ0ip5gyeme-Q"
+      channel_id: "UCX6b17PVsYBQ0ip5gyeme-Q"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "TED-Ed"
+      url: "https://www.youtube.com/channel/UCsooa4yRKGN_zEE8iknghZA"
+      channel_id: "UCsooa4yRKGN_zEE8iknghZA"
+      type: "youtube"
+      language: "en"
+      reliability: 0.9
+    - name: "ASAPScience"
+      url: "https://www.youtube.com/channel/UCC552Sd-3nyi_tk2BudLUzA"
+      channel_id: "UCC552Sd-3nyi_tk2BudLUzA"
+      type: "youtube"
+      language: "en"
+      reliability: 0.8
+    - name: "Physics Girl"
+      url: "https://www.youtube.com/channel/UC7DdEm33SyaTDtWYGO2CwdA"
+      channel_id: "UC7DdEm33SyaTDtWYGO2CwdA"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "SmarterEveryDay"
+      url: "https://www.youtube.com/channel/UC6107grRI4m0o2-emgoDnAA"
+      channel_id: "UC6107grRI4m0o2-emgoDnAA"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    - name: "Mark Rober"
+      url: "https://www.youtube.com/channel/UCY1kMZp36IQSyNx_9h4mpCg"
+      channel_id: "UCY1kMZp36IQSyNx_9h4mpCg"
+      type: "youtube"
+      language: "en"
+      reliability: 0.85
+    # Türkçe Bilim YouTube Kanalları
+    - name: "Bilim ve Teknik"
+      url: "https://www.youtube.com/channel/UCJ5v_MCY6GNUBTO8-D3XoAg"
+      channel_id: "UCJ5v_MCY6GNUBTO8-D3XoAg"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.9
+    - name: "Bilim Genç"
+      url: "https://www.youtube.com/channel/UCJ5v_MCY6GNUBTO8-D3XoAg"
+      channel_id: "UCJ5v_MCY6GNUBTO8-D3XoAg"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.9
+    - name: "Barış Özcan"
+      url: "https://www.youtube.com/channel/UCv6jcPwFujuTIwFQ11jt1bQ"
+      channel_id: "UCv6jcPwFujuTIwFQ11jt1bQ"
+      type: "youtube"
+      language: "tr"
+      reliability: 0.85 
